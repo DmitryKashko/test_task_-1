@@ -1,0 +1,69 @@
+$font-stack: Arial, sans-serif;
+$text-color: #111827;
+$muted-color: #6b7280;
+$border-color: #e5e7eb;
+
+body {
+    font-family: $font-stack;
+    color: $text-color;
+    margin: 32px;
+    background: #fafafa;
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.box {
+    max-width: 860px;
+    padding: 20px;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.section {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.post-list {
+    display: grid;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.post-card {
+    padding: 12px;
+    border: 1px solid $border-color;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 16px 0;
+    color: $muted-color;
+}
+
+.pagination {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.post-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
